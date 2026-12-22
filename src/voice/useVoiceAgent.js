@@ -45,10 +45,16 @@ function isLikelyEcho(candidate, spoken) {
 }
 
 const MALE_VOICE_RE =
-  /(\bmale\b|\bman\b|daniel|alex|fred|david|mark|george|ryan|guy|eric|liam|christopher|arthur|aaron|albert|bruce|junior|ralph|reed|rocko|eddy|grandpa|oliver|thomas|lee|rishi)/i;
+  /(\bmale\b|\bman\b|daniel|alex|fred|david|mark|george|ryan|guy|eric|liam|christopher|arthur|aaron|albert|bruce|junior|ralph|reed|rocko|eddy|grandpa|oliver|thomas|lee|rishi|bad news|good news|bahh|bells|boing|bubbles|cellos|jester|organ|superstar|trinoids|whisper|wobble|zarvox)/i;
 
-const FEMALE_PREFERRED_RE =
-  /(\bfemale\b|samantha|ava|aria|jenny|zira|victoria|karen|moira|tessa|serena|stephanie|susan|allison|fiona|kate|google us english|google uk english female|hazel|libby|sonia|natasha|clara)/i;
+const FEMALE_PRIORITY_PATTERNS = [
+  /google uk english female/i,
+  /\bsamantha\b/i,
+  /microsoft\s+(aria|jenny|zira|libby|sonia|natasha|clara)/i,
+  /google us english/i,
+  /\b(ava|karen|moira|tessa|victoria|serena|stephanie|susan|allison|fiona|kate|kathy|flo|shelley)\b/i,
+  /\bfemale\b/i,
+];
 
 function pickNaturalVoice() {
   if (typeof window === 'undefined' || !window.speechSynthesis) return null;
@@ -59,15 +65,40 @@ function pickNaturalVoice() {
   const isEn = (v) => /^en/i.test(v.lang);
   const notMale = (v) => !MALE_VOICE_RE.test(v.name);
 
+  for (const pattern of FEMALE_PRIORITY_PATTERNS) {
+    const match =
+      voices.find((v) => isEnUsGb(v) && notMale(v) && pattern.test(v.name)) ||
+      voices.find((v) => isEn(v) && notMale(v) && pattern.test(v.name));
+    if (match) return match;
+  }
+
   return (
-    voices.find((v) => isEnUsGb(v) && notMale(v) && FEMALE_PREFERRED_RE.test(v.name)) ||
-    voices.find((v) => isEn(v) && notMale(v) && FEMALE_PREFERRED_RE.test(v.name)) ||
     voices.find((v) => isEnUsGb(v) && notMale(v)) ||
     voices.find((v) => isEn(v) && notMale(v)) ||
     voices.find((v) => isEnUsGb(v)) ||
     voices.find((v) => isEn(v)) ||
     voices[0]
   );
+}
+
+function waitForVoices(timeoutMs = 250) {
+  if (typeof window === 'undefined' || !window.speechSynthesis) {
+    return Promise.resolve();
+  }
+  if (window.speechSynthesis.getVoices().length > 0) {
+    return Promise.resolve();
+  }
+  return new Promise((resolve) => {
+    let done = false;
+    const finish = () => {
+      if (done) return;
+      done = true;
+      window.speechSynthesis.removeEventListener?.('voiceschanged', finish);
+      resolve();
+    };
+    window.speechSynthesis.addEventListener?.('voiceschanged', finish);
+    setTimeout(finish, timeoutMs);
+  });
 }
 
 export function useVoiceAgent({ barsRef }) {
@@ -322,7 +353,7 @@ export function useVoiceAgent({ barsRef }) {
     ]);
   }, []);
 
-  const speakWithBrowserFallback = useCallback((text, mySeq) => {
+  const speakWithBrowserFallback = useCallback(async (text, mySeq) => {
     if (
       mySeq !== speechSeqRef.current ||
       mutedRef.current ||
@@ -337,12 +368,16 @@ export function useVoiceAgent({ barsRef }) {
     }
 
     try {
+      await waitForVoices(250);
+      if (mySeq !== speechSeqRef.current || mutedRef.current) return;
+
       window.speechSynthesis.cancel();
       const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'en-US';
       const voice = pickNaturalVoice();
       if (voice) utter.voice = voice;
       utter.rate = 1.03;
-      utter.pitch = 1.0;
+      utter.pitch = 1.02;
 
       utter.onstart = () => {
         if (mySeq !== speechSeqRef.current) return;
