@@ -241,6 +241,34 @@ button {
   border-radius: 8px;
 }
 
+.dt-brand-mark {
+  position: relative;
+  display: inline-block;
+  flex: none;
+}
+
+.dt-brand-mark-inner {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 56%;
+  height: 70%;
+  transform: translate(-54%, -50%);
+  background-color: var(--token-d2ZZYIuq_, #8d8c90);
+  -webkit-mask-image: url('/images/voxtalk-logo-mark.png');
+  mask-image: url('/images/voxtalk-logo-mark.png');
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+html[data-dt-theme='dark'] .dt-brand-mark-inner {
+  background-color: #69686b;
+}
+
 .dt-nav-center {
   flex: none;
   display: flex;
