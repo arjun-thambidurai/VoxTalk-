@@ -44,14 +44,28 @@ function isLikelyEcho(candidate, spoken) {
   return matched / candWords.length >= 0.6;
 }
 
+const MALE_VOICE_RE =
+  /(\bmale\b|\bman\b|daniel|alex|fred|david|mark|george|ryan|guy|eric|liam|christopher|arthur|aaron|albert|bruce|junior|ralph|reed|rocko|eddy|grandpa|oliver|thomas|lee|rishi)/i;
+
+const FEMALE_PREFERRED_RE =
+  /(\bfemale\b|samantha|ava|aria|jenny|zira|victoria|karen|moira|tessa|serena|stephanie|susan|allison|fiona|kate|google us english|google uk english female|hazel|libby|sonia|natasha|clara)/i;
+
 function pickNaturalVoice() {
   if (typeof window === 'undefined' || !window.speechSynthesis) return null;
   const voices = window.speechSynthesis.getVoices();
   if (!voices.length) return null;
+
+  const isEnUsGb = (v) => /en[-_](US|GB)/i.test(v.lang);
+  const isEn = (v) => /^en/i.test(v.lang);
+  const notMale = (v) => !MALE_VOICE_RE.test(v.name);
+
   return (
-    voices.find((v) => /en[-_](US|GB)/i.test(v.lang) && /Samantha|Google|Ava|Aria|Natural|Siri/i.test(v.name)) ||
-    voices.find((v) => /en[-_](US|GB)/i.test(v.lang)) ||
-    voices.find((v) => /^en/i.test(v.lang)) ||
+    voices.find((v) => isEnUsGb(v) && notMale(v) && FEMALE_PREFERRED_RE.test(v.name)) ||
+    voices.find((v) => isEn(v) && notMale(v) && FEMALE_PREFERRED_RE.test(v.name)) ||
+    voices.find((v) => isEnUsGb(v) && notMale(v)) ||
+    voices.find((v) => isEn(v) && notMale(v)) ||
+    voices.find((v) => isEnUsGb(v)) ||
+    voices.find((v) => isEn(v)) ||
     voices[0]
   );
 }
@@ -99,6 +113,17 @@ export function useVoiceAgent({ barsRef }) {
   elevenlabsRef.current = elevenlabsAvailable;
   aiChatRef.current = aiChatAvailable;
   messagesRef.current = messages;
+
+  // Preload browser speechSynthesis voices so female voice is ready on first tap
+  useEffect(() => {
+    if (typeof window === 'undefined' || !window.speechSynthesis) return undefined;
+    window.speechSynthesis.getVoices();
+    const onVoices = () => window.speechSynthesis.getVoices();
+    window.speechSynthesis.addEventListener?.('voiceschanged', onVoices);
+    return () => {
+      window.speechSynthesis.removeEventListener?.('voiceschanged', onVoices);
+    };
+  }, []);
 
   // Check server-side ElevenLabs & Groq configuration on mount
   useEffect(() => {

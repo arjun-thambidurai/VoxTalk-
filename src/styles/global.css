@@ -254,7 +254,7 @@ button {
   width: 56%;
   height: 70%;
   transform: translate(-54%, -50%);
-  background-color: var(--token-d2ZZYIuq_, #8d8c90);
+  background-color: #ffffff;
   -webkit-mask-image: url('/images/voxtalk-logo-mark.png');
   mask-image: url('/images/voxtalk-logo-mark.png');
   -webkit-mask-size: contain;
