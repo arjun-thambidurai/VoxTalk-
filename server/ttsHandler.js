@@ -56,6 +56,13 @@ function sendAudio(res, buffer, cacheStatus) {
 }
 
 function readRequestBody(req, maxBytes = 8192) {
+  if (req.body !== undefined) {
+    const serialized = typeof req.body === 'string' ? req.body : JSON.stringify(req.body || {});
+    if (Buffer.byteLength(serialized, 'utf8') > maxBytes) {
+      return Promise.reject(new Error('Request body too large'));
+    }
+    return Promise.resolve(serialized);
+  }
   return new Promise((resolve, reject) => {
     let total = 0;
     const chunks = [];
