@@ -1,0 +1,131 @@
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter-300.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter-400-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter-500.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter-600.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter-700-italic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lora';
+  src: url('/fonts/lora-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --font-inter: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-lora: 'Lora', Georgia, serif;
+}
+
+@media (min-width: 1200px) and (max-width: 1439.98px) {
+  :root {
+    font-size: 90%;
+  }
+}
+
+html[data-dt-theme='light'],
+:root {
+  --token-WRD19gPeG: #ffffff;
+  --token-mK_50YgcE: #f5f5f4;
+  --token-wv5WyAp0V: #ededec;
+  --token-oQUWf95dl: #e6e6e7;
+  --token-nh7H79swD: #ffffff;
+  --token-a8DhV4mLE: #050409;
+  --token-mQBH4e4KV: #69686b;
+  --token-d2ZZYIuq_: #8d8c90;
+  --token-wGxjPWXya: #02ccfe;
+  --token-aeRfZ6yFZ: #dff8ff;
+  --token-STkEDFIj8: #58d27a;
+  --token-HX_QpCDOV: #1e7a3b;
+  --token-Nd6KwTIJz: #1a1a1f;
+  --token-LA4mbb3X_: #3a393e;
+  --token-N4hl3V3b2: #0b0b0e;
+  --token-lS0lE87H3: rgba(255, 255, 255, 0.16);
+  --token-TRsz7ZGeb: rgba(255, 255, 255, 0.22);
+  --token-bSBkuBwwO: rgba(255, 255, 255, 0.55);
+  --token-HgDqbLPYl: rgba(5, 4, 9, 0.16);
+  --token-wywJNsvRn: rgba(255, 255, 255, 0.45);
+  --token-f9LUua7MT: rgba(255, 255, 255, 0.8);
+  --token-zgzuutGJn: rgba(255, 255, 255, 0.12);
+  --token-AP7b9QmO3: #050409;
+  --token-QrZw40q8f: rgba(255, 255, 255, 0);
+  --token-QyfY8eChi: #ededec;
+  --token-jZVZkO3M5: #f5f5f4;
+  --token-XZk66b0QB: #69686b;
+}
+
+html[data-dt-theme='dark'] {
+  --token-WRD19gPeG: #000000;
+  --token-mK_50YgcE: #141318;
+  --token-wv5WyAp0V: #1c1b21;
+  --token-oQUWf95dl: rgba(243, 242, 239, 0.12);
+  --token-a8DhV4mLE: #f3f2ef;
+  --token-mQBH4e4KV: rgba(243, 242, 239, 0.62);
+  --token-d2ZZYIuq_: rgba(243, 242, 239, 0.42);
+  --token-HgDqbLPYl: rgba(243, 242, 239, 0.16);
+  --token-QrZw40q8f: rgba(255, 255, 255, 0.14);
+}
+
+html.dt-theme-fade,
+html.dt-theme-fade *,
+html.dt-theme-fade *::before,
+html.dt-theme-fade *::after {
+  transition:
+    background-color 0.5s ease,
+    color 0.5s ease,
+    border-color 0.5s ease,
+    fill 0.5s ease,
+    stroke 0.5s ease !important;
+}

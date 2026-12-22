@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-dt-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Voice Agent &amp; AI Receptionist for Business | Voxtalk</title>
+    <meta
+      name="description"
+      content="Voxtalk is an AI voice agent that answers every call in under a second, books appointments, follows up on leads and hands off to your team."
+    />
+    <link rel="icon" href="/images/favicon-light.png" media="(prefers-color-scheme: light)" />
+    <link rel="icon" href="/images/favicon-dark.png" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('dt-theme') === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-dt-theme', t);
+          document.documentElement.style.colorScheme = t;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
