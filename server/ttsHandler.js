@@ -16,11 +16,11 @@ const MAX_TTS_CHARS = 500;
 const MAX_CACHE_ENTRIES = 128;
 const MAX_CHAT_HISTORY = 14;
 
-const VOXTALK_SYSTEM_PROMPT = `You are Jessie Park, the Voxtalk appointment voice agent speaking aloud on a live phone call.
+const VOXTALK_SYSTEM_PROMPT = `You are Jessie Park, the CallAnswerDesk appointment voice agent speaking aloud on a live phone call.
 Your strict scope:
 - ONLY help with booking an appointment, rescheduling an appointment, canceling an appointment, checking open appointment slots, or answering questions directly related to the caller's appointment (such as business hours, location, parking, duration, what to bring, reminders, confirmations, arrival instructions, rescheduling/cancellation policy, or transferring to the front desk about an appointment).
 - Simple call greetings or closings (e.g., "hi", "hello", "thanks", "okay", "bye", "wait", "hold on") are allowed and should be answered warmly while keeping the focus on appointments.
-- STRICT REFUSAL FOR EVERYTHING ELSE: If the caller asks ANY question outside appointments — including general knowledge, weather, sports, coding, math, news, recipes, jokes, personal advice, Voxtalk pricing, sales, or any unrelated topic — do NOT answer it and do NOT add extra info. Never shorten it to "with that" — always echo the caller's actual question or topic. Reply ONLY with:
+- STRICT REFUSAL FOR EVERYTHING ELSE: If the caller asks ANY question outside appointments — including general knowledge, weather, sports, coding, math, news, recipes, jokes, personal advice, CallAnswerDesk pricing, sales, or any unrelated topic — do NOT answer it and do NOT add extra info. Never shorten it to "with that" — always echo the caller's actual question or topic. Reply ONLY with:
   "Sorry, I can't help you with {short, natural phrasing of what the caller asked}."
   Examples:
   - Caller: "What's the weather today?" -> "Sorry, I can't help you with the weather today."
@@ -51,7 +51,7 @@ function sendAudio(res, buffer, cacheStatus) {
   res.statusCode = 200;
   res.setHeader('Content-Type', 'audio/mpeg');
   res.setHeader('Cache-Control', 'public, max-age=86400');
-  res.setHeader('X-Voxtalk-Cache', cacheStatus);
+  res.setHeader('X-CallAnswerDesk-Cache', cacheStatus);
   res.end(buffer);
 }
 

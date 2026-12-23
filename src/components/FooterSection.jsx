@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { FOOTER_COLUMNS } from '../data/siteData';
-import { VoxtalkMark } from './Icons';
+import { CallAnswerDeskMark } from './Icons';
 
 function DotFieldCanvas() {
   const canvasRef = useRef(null);
@@ -141,8 +141,8 @@ export function FooterSection({ onNavigate }) {
                 onNavigate('#top');
               }}
             >
-              <VoxtalkMark width={52} height={46} />
-              <span className="dt-footer-brand-name">Voxtalk</span>
+              <CallAnswerDeskMark width={52} height={46} />
+              <span className="dt-footer-brand-name">CallAnswerDesk</span>
             </a>
 
             <div className="dt-footer-links">
@@ -172,7 +172,7 @@ export function FooterSection({ onNavigate }) {
 
           <div className="dt-footer-legal">
             <p>
-              © 2026 Voxtalk, Inc. Crafted by{' '}
+              © 2026 CallAnswerDesk, Inc. Crafted by{' '}
               <a
                 href="https://www.linkedin.com/in/arjunthambidurai/"
                 target="_blank"

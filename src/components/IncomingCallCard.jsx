@@ -31,7 +31,7 @@ export function IncomingCallCard({ initialSeconds = 42, className = '' }) {
       <div className="dt-incoming-caller">
         <img
           src="/images/caller-sofia.jpg"
-          alt="Caller portrait on a Voxtalk incoming call card"
+          alt="Caller portrait on a CallAnswerDesk incoming call card"
           loading="lazy"
           className="dt-incoming-avatar"
         />

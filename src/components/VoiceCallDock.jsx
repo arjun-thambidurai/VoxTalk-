@@ -80,7 +80,7 @@ export function VoiceCallDock({
     <aside
       className="dt-voice-dock"
       role="dialog"
-      aria-label="Voxtalk voice agent session"
+      aria-label="CallAnswerDesk voice agent session"
       data-framer-name="Voice agent dock"
     >
       <div className="dt-vd-header">
@@ -182,7 +182,7 @@ export function VoiceCallDock({
             key={msg.id}
             className={`dt-vd-msg ${msg.role === 'user' ? 'is-user' : 'is-assistant'}`}
           >
-            <span className="dt-vd-msg-role">{msg.role === 'user' ? 'You' : 'Voxtalk'}</span>
+            <span className="dt-vd-msg-role">{msg.role === 'user' ? 'You' : 'CallAnswerDesk'}</span>
             <p className="dt-vd-msg-text">{msg.text}</p>
           </div>
         ))}
@@ -220,8 +220,8 @@ export function VoiceCallDock({
           className="dt-vd-input"
           value={draft}
           onChange={(e) => setDraft(e.target.value)}
-          placeholder="Ask Voxtalk anything…"
-          aria-label="Send a message to Voxtalk"
+          placeholder="Ask CallAnswerDesk anything…"
+          aria-label="Send a message to CallAnswerDesk"
         />
         <button type="submit" className="dt-vd-send" disabled={!draft.trim()} aria-label="Send message">
           <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">

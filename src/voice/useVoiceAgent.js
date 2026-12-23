@@ -742,7 +742,7 @@ export function useVoiceAgent({ barsRef }) {
     if (!activeRef.current) return;
     clearAutoTimers();
     cancelSpeech();
-    setNotice('Playing 4-turn Voxtalk call preview.');
+    setNotice('Playing 4-turn CallAnswerDesk call preview.');
     setMessages([]);
     demoStateRef.current = {};
     setAutoDemoRunning(true);

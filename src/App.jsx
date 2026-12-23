@@ -48,21 +48,21 @@ const DemoPage = lazy(() =>
 );
 
 const PAGE_TITLES = {
-  home: 'AI Voice Agent & AI Receptionist for Business | Voxtalk',
-  product: 'AI Voice Agent Platform and Features | Voxtalk',
-  'use-cases': 'AI Receptionist Use Cases by Industry | Voxtalk',
-  integrations: 'AI Voice Agent Integrations for CRM and Calendar | Voxtalk',
-  pricing: 'AI Voice Agent Pricing and Plans | Voxtalk',
-  customers: 'AI Voice Agent Customer Stories | Voxtalk',
-  blog: 'AI Voice Agent Blog: Guides and Research | Voxtalk',
-  about: 'About Voxtalk | The team behind the AI receptionist',
-  careers: 'Careers at Voxtalk | Help every business answer every call',
-  changelog: 'Product Updates and Changelog | Voxtalk',
-  security: 'Security and Data Protection | Voxtalk',
-  privacy: 'Privacy Policy | Voxtalk AI Voice Agent',
-  terms: 'Terms of Service | Voxtalk AI Voice Agent',
-  cookies: 'Cookie Policy | Voxtalk AI Voice Agent',
-  demo: 'Book an AI Voice Agent Demo | Voxtalk',
+  home: 'AI Voice Agent & AI Receptionist for Business | CallAnswerDesk',
+  product: 'AI Voice Agent Platform and Features | CallAnswerDesk',
+  'use-cases': 'AI Receptionist Use Cases by Industry | CallAnswerDesk',
+  integrations: 'AI Voice Agent Integrations for CRM and Calendar | CallAnswerDesk',
+  pricing: 'AI Voice Agent Pricing and Plans | CallAnswerDesk',
+  customers: 'AI Voice Agent Customer Stories | CallAnswerDesk',
+  blog: 'AI Voice Agent Blog: Guides and Research | CallAnswerDesk',
+  about: 'About CallAnswerDesk | The team behind the AI receptionist',
+  careers: 'Careers at CallAnswerDesk | Help every business answer every call',
+  changelog: 'Product Updates and Changelog | CallAnswerDesk',
+  security: 'Security and Data Protection | CallAnswerDesk',
+  privacy: 'Privacy Policy | CallAnswerDesk AI Voice Agent',
+  terms: 'Terms of Service | CallAnswerDesk AI Voice Agent',
+  cookies: 'Cookie Policy | CallAnswerDesk AI Voice Agent',
+  demo: 'Book an AI Voice Agent Demo | CallAnswerDesk',
 };
 
 const ROUTE_TO_PAGE = {

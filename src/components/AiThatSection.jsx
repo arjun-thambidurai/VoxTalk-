@@ -1,4 +1,4 @@
-import { VoxtalkMark } from './Icons';
+import { CallAnswerDeskMark } from './Icons';
 
 export function AiThatSection({ items, activeIndex, containerRef, onNavigate }) {
   return (
@@ -9,7 +9,7 @@ export function AiThatSection({ items, activeIndex, containerRef, onNavigate }) 
             <h2 className="dt-h2-64">AI that</h2>
             <div className="dt-aithat-bottom">
               <div className="dt-aithat-mark" aria-hidden="true">
-                <VoxtalkMark width={46} height={40} />
+                <CallAnswerDeskMark width={46} height={40} />
               </div>
               <a
                 href="/pricing"

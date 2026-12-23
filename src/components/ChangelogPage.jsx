@@ -16,7 +16,7 @@ export function ChangelogPage({ onNavigate }) {
               <h1 className="dt-display-xl">
                 <span>What is new</span>
                 <br />
-                <span className="dt-text-dim">in Voxtalk.</span>
+                <span className="dt-text-dim">in CallAnswerDesk.</span>
               </h1>
               <div className="dt-subpage-hero-row">
                 <p className="dt-subpage-intro">

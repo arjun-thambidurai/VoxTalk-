@@ -7,7 +7,7 @@ export const DEMO_QUICK_PROMPTS = [
 ];
 
 export const DEMO_GREETING =
-  "Hey, thank you for calling! I'm Jessie Park, your Voxtalk agent, and I can help you with booking an appointment or any other queries related to your appointment.";
+  "Hey, thank you for calling! I'm Jessie Park, your CallAnswerDesk agent, and I can help you with booking an appointment or any other queries related to your appointment.";
 
 export const AUTO_DEMO_SCRIPT = [
   {
@@ -124,7 +124,7 @@ export function getDemoReply(userText, state = {}) {
 
   if (/^(hi|hello|hey|good morning|good afternoon|good evening|wait|hold on|excuse me)$/i.test(q)) {
     return {
-      text: "Hey! I'm Jessie Park, your Voxtalk agent. How can I help with your appointment today?",
+      text: "Hey! I'm Jessie Park, your CallAnswerDesk agent. How can I help with your appointment today?",
       state: nextState,
     };
   }

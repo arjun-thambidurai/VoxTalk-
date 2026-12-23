@@ -88,7 +88,7 @@ export function ProductPage({ onNavigate }) {
               </h1>
               <div className="dt-subpage-hero-row">
                 <p className="dt-subpage-intro">
-                  Voxtalk answers, books, follows up and reports back in a natural voice, inside the
+                  CallAnswerDesk answers, books, follows up and reports back in a natural voice, inside the
                   tools you already use.
                 </p>
                 <div className="dt-subpage-actions">

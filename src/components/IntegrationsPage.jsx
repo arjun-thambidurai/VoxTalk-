@@ -33,7 +33,7 @@ export function IntegrationsPage({ onNavigate }) {
               </h1>
               <div className="dt-subpage-hero-row">
                 <p className="dt-subpage-intro">
-                  Calendars, CRMs, payments and help desks. Connect them in a few clicks and Voxtalk
+                  Calendars, CRMs, payments and help desks. Connect them in a few clicks and CallAnswerDesk
                   reads, books and logs without anyone copying notes.
                 </p>
                 <div className="dt-subpage-actions">

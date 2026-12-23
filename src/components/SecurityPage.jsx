@@ -30,7 +30,7 @@ export function SecurityPage({ onNavigate }) {
               </h1>
               <div className="dt-subpage-hero-row">
                 <p className="dt-subpage-intro">
-                  Patient details, card numbers and private conversations pass through Voxtalk every
+                  Patient details, card numbers and private conversations pass through CallAnswerDesk every
                   second. We protect them like they are our own.
                 </p>
                 <div className="dt-subpage-actions">
@@ -198,8 +198,8 @@ export function SecurityPage({ onNavigate }) {
                     <h3>Reporting an issue</h3>
                     <p>
                       Found something? Email{' '}
-                      <a href="mailto:security@voxtalk.ai" className="dt-footer-credit-link">
-                        security@voxtalk.ai
+                      <a href="mailto:security@callanswerdesk.ai" className="dt-footer-credit-link">
+                        security@callanswerdesk.ai
                       </a>
                       . We reply within one business day and run a paid bug bounty for valid
                       reports.

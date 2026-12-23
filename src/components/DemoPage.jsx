@@ -146,7 +146,7 @@ export function DemoPage({ onNavigate }) {
                   <p className="dt-demo-confirm-body">
                     Thanks{form.firstName ? `, ${form.firstName}` : ''}! Our team will reach out to{' '}
                     <strong>{form.email || 'your email'}</strong> within one working day to set up
-                    your live Voxtalk agent for {form.company || 'your business'}.
+                    your live CallAnswerDesk agent for {form.company || 'your business'}.
                   </p>
                   <div className="dt-demo-confirm-actions">
                     <button
@@ -431,7 +431,7 @@ export function DemoPage({ onNavigate }) {
                   <div className="dt-demo-quote-who">
                     <img
                       src="/images/demo-grace.jpg"
-                      alt="Grace Owusu, practice manager at Juniper Dental, a Voxtalk customer"
+                      alt="Grace Owusu, practice manager at Juniper Dental, a CallAnswerDesk customer"
                       className="dt-demo-quote-avatar"
                     />
                     <div className="dt-demo-quote-meta">

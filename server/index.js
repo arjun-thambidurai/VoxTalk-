@@ -94,5 +94,5 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`Voxtalk server listening on http://localhost:${PORT}`);
+  console.log(`CallAnswerDesk server listening on http://localhost:${PORT}`);
 });

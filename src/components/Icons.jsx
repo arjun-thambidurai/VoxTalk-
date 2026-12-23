@@ -1,4 +1,4 @@
-export function VoxtalkMark({ width = 50, height = 44 }) {
+export function CallAnswerDeskMark({ width = 50, height = 44 }) {
   return (
     <span
       className="dt-brand-mark"
