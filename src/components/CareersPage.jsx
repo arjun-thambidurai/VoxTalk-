@@ -40,7 +40,7 @@ export function CareersPage({ onNavigate }) {
                     className="dt-cta-pill dt-cta-outline"
                     onClick={scrollTo('benefits')}
                   >
-                    Life at Voxtalk
+                    Life at CallAnswerDesk
                   </a>
                 </div>
               </div>
@@ -54,7 +54,7 @@ export function CareersPage({ onNavigate }) {
         <div className="dt-co-hero-media">
           <img
             src="/images/careers-hero.jpg"
-            alt="Three Voxtalk teammates talking around a meeting table"
+            alt="Three CallAnswerDesk teammates talking around a meeting table"
           />
         </div>
       </section>
@@ -143,7 +143,7 @@ export function CareersPage({ onNavigate }) {
       <section className="dt-product-section dt-bento-top-gap" data-framer-name="Quote">
         <div className="dt-uc-feature-quote">
           <div className="dt-uc-feature-photo">
-            <img src="/images/team-leo.jpg" alt="Leo Martins, Engineering lead at Voxtalk in Lisbon" />
+            <img src="/images/team-leo.jpg" alt="Leo Martins, Engineering lead at CallAnswerDesk in Lisbon" />
           </div>
           <div className="dt-uc-feature-copy">
             <blockquote className="dt-uc-feature-text">

@@ -20,7 +20,7 @@ export function CustomersPage({ onNavigate }) {
               </h1>
               <div className="dt-subpage-hero-row">
                 <p className="dt-subpage-intro">
-                  Clinics, trades, hotels and garages use Voxtalk to answer every call, book more
+                  Clinics, trades, hotels and garages use CallAnswerDesk to answer every call, book more
                   work and give their people their day back.
                 </p>
                 <div className="dt-subpage-actions">
@@ -82,7 +82,7 @@ export function CustomersPage({ onNavigate }) {
           <div className="dt-cust-featured-media">
             <img
               src="/images/uc-dental.jpg"
-              alt="Patient smiling at her dentist in a bright clinic that books visits with Voxtalk"
+              alt="Patient smiling at her dentist in a bright clinic that books visits with CallAnswerDesk"
             />
             <div className="dt-cust-featured-glass">
               <strong>311</strong>

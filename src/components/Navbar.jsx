@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { MENU_COMPANY_LINKS, MENU_MAIN_LINKS, MENU_SOCIAL_LINKS } from '../data/siteData';
-import { MoonIcon, UserIcon, VoxtalkMark } from './Icons';
+import { MoonIcon, UserIcon, CallAnswerDeskMark } from './Icons';
 
 export function Navbar({ theme, onToggleTheme, onNavigate }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -54,11 +54,11 @@ export function Navbar({ theme, onToggleTheme, onNavigate }) {
         <div className="dt-nav-brand">
           <a
             href="/"
-            aria-label="Voxtalk home"
+            aria-label="CallAnswerDesk home"
             className="dt-brand-link"
             onClick={(e) => handleLinkClick(e, '#top')}
           >
-            <VoxtalkMark width={50} height={44} />
+            <CallAnswerDeskMark width={50} height={44} />
           </a>
         </div>
 

@@ -24,7 +24,7 @@ export function AboutPage({ onNavigate }) {
                 <span className="dt-text-dim">that pick up.</span>
               </h1>
               <p className="dt-subpage-intro">
-                Voxtalk started in a dental office where the phone never stopped ringing. Today 48
+                CallAnswerDesk started in a dental office where the phone never stopped ringing. Today 48
                 people in San Francisco and Lisbon make sure no small business misses a call.
               </p>
             </div>
@@ -37,7 +37,7 @@ export function AboutPage({ onNavigate }) {
         <div className="dt-co-hero-media">
           <img
             src="/images/about-hero.jpg"
-            alt="Voxtalk team working together at a laptop in the San Francisco office"
+            alt="CallAnswerDesk team working together at a laptop in the San Francisco office"
           />
         </div>
       </section>
@@ -136,7 +136,7 @@ export function AboutPage({ onNavigate }) {
                 {ABOUT_TEAM.map((person) => (
                   <article key={person.name} className="dt-about-member">
                     <div className="dt-about-member-photo">
-                      <img src={person.src} alt={`${person.name}, ${person.role} at Voxtalk`} />
+                      <img src={person.src} alt={`${person.name}, ${person.role} at CallAnswerDesk`} />
                     </div>
                     <h3>{person.name}</h3>
                     <p className="dt-text-dim">{person.role}</p>

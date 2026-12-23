@@ -247,7 +247,7 @@ export function BlogPage({ onNavigate }) {
                 <div className="dt-blog-subscribed" role="status">
                   <strong>You are subscribed.</strong>
                   <p className="dt-text-dim">
-                    Look out for the next monthly note from the Voxtalk team.
+                    Look out for the next monthly note from the CallAnswerDesk team.
                   </p>
                 </div>
               ) : (

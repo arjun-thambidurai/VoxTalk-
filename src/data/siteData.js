@@ -180,7 +180,7 @@ export const VOICES = [
     alt: 'Ava, a friendly AI receptionist voice',
     objectPosition: '50% 20%',
     elevenVoiceId: 'hpp4J3VqNfWAUOO0d1Us',
-    sampleText: "Hi, I'm Ava from Voxtalk. How can I help with your appointment today?",
+    sampleText: "Hi, I'm Ava from CallAnswerDesk. How can I help with your appointment today?",
   },
   {
     id: 'Mateo',
@@ -202,7 +202,7 @@ export const VOICES = [
     alt: 'Imani, a calm AI receptionist voice',
     objectPosition: '50% 15%',
     elevenVoiceId: 'Xb7hH8MSUJpSbSDYk0k2',
-    sampleText: "Good day, you've reached Voxtalk. I'm Imani—how may I assist you?",
+    sampleText: "Good day, you've reached CallAnswerDesk. I'm Imani—how may I assist you?",
   },
   {
     id: 'Sofia',
@@ -213,7 +213,7 @@ export const VOICES = [
     alt: 'Sofia, an upbeat AI receptionist voice',
     objectPosition: '50% 15%',
     elevenVoiceId: 'cgSgspJ2msm6clMCkdW9',
-    sampleText: "Hi! I'm Sofia with Voxtalk. Let's get your appointment scheduled right away.",
+    sampleText: "Hi! I'm Sofia with CallAnswerDesk. Let's get your appointment scheduled right away.",
   },
   {
     id: 'Ken',
@@ -224,7 +224,7 @@ export const VOICES = [
     alt: 'Ken, a patient AI receptionist voice',
     objectPosition: '50% 15%',
     elevenVoiceId: 'pqHfZKP75CvOlQylNhV4',
-    sampleText: 'Hello, this is Ken at Voxtalk. I can help confirm or move your appointment.',
+    sampleText: 'Hello, this is Ken at CallAnswerDesk. I can help confirm or move your appointment.',
   },
 ];
 
@@ -232,7 +232,7 @@ export const FAQS = [
   {
     question: 'Will callers know they are talking to AI?',
     answer:
-      'Voxtalk sounds natural, but it always introduces itself as your assistant. Honesty builds trust, and callers mostly care that their problem gets solved fast.',
+      'CallAnswerDesk sounds natural, but it always introduces itself as your assistant. Honesty builds trust, and callers mostly care that their problem gets solved fast.',
   },
   {
     question: 'What do I need to get started?',
@@ -514,7 +514,7 @@ export const PRODUCT_FAQS = [
   {
     question: 'Can I keep my phone number?',
     answer:
-      'Yes. Forward your existing number to Voxtalk or port it over. Callers keep dialling the number they already know.',
+      'Yes. Forward your existing number to CallAnswerDesk or port it over. Callers keep dialling the number they already know.',
   },
   {
     question: 'What happens when the agent is unsure?',
@@ -621,7 +621,7 @@ export const INTEGRATIONS_FAQS = [
   {
     question: 'How long does it take to connect?',
     answer:
-      'Most tools take two minutes. Sign in, pick what Voxtalk can read and book into, then make a test call to see it work.',
+      'Most tools take two minutes. Sign in, pick what CallAnswerDesk can read and book into, then make a test call to see it work.',
   },
   {
     question: 'What if my tool is not listed?',
@@ -631,7 +631,7 @@ export const INTEGRATIONS_FAQS = [
   {
     question: 'Is my data safe?',
     answer:
-      'Voxtalk only asks for the access each tool needs, encrypts every token and never reads data it does not use on a call. You can disconnect any tool in one click.',
+      'CallAnswerDesk only asks for the access each tool needs, encrypts every token and never reads data it does not use on a call. You can disconnect any tool in one click.',
   },
 ];
 
@@ -837,13 +837,13 @@ export const ABOUT_OFFICES = [
     city: 'San Francisco',
     desc: 'Product, sales and support',
     src: '/images/office-sf.jpg',
-    alt: 'Voxtalk office in San Francisco',
+    alt: 'CallAnswerDesk office in San Francisco',
   },
   {
     city: 'Lisbon',
     desc: 'Voice research and engineering',
     src: '/images/office-lisbon.jpg',
-    alt: 'Voxtalk office in Lisbon',
+    alt: 'CallAnswerDesk office in Lisbon',
   },
 ];
 
@@ -1089,12 +1089,12 @@ export const PRIVACY_DOC = {
   titleLead: 'Privacy',
   titleMuted: 'Policy.',
   intro:
-    'What we collect when Voxtalk answers your calls, why we collect it and the choices you have. Written to be read, not skimmed past.',
+    'What we collect when CallAnswerDesk answers your calls, why we collect it and the choices you have. Written to be read, not skimmed past.',
   sideLabel: 'Privacy',
-  lead: 'Voxtalk, Inc. (“Voxtalk”, “we”) answers phone calls for businesses. This policy explains how we handle personal data for our customers, the people who call them and visitors to this website.',
+  lead: 'CallAnswerDesk, Inc. (“CallAnswerDesk”, “we”) answers phone calls for businesses. This policy explains how we handle personal data for our customers, the people who call them and visitors to this website.',
   sections: PRIVACY_POLICY_SECTIONS,
   contactBody: 'Our privacy team answers every message within five working days.',
-  contactEmail: 'privacy@voxtalk.ai',
+  contactEmail: 'privacy@callanswerdesk.ai',
 };
 
 export const TERMS_DOC = {
@@ -1103,13 +1103,13 @@ export const TERMS_DOC = {
   titleLead: 'Terms of',
   titleMuted: 'Service.',
   intro:
-    'The agreement between you and Voxtalk when you use our voice agents, dashboard and API. Plain words wherever the law allows.',
+    'The agreement between you and CallAnswerDesk when you use our voice agents, dashboard and API. Plain words wherever the law allows.',
   sideLabel: 'Terms',
-  lead: 'These terms apply when you create a Voxtalk account or use our service on behalf of a business. By using Voxtalk you agree to them.',
+  lead: 'These terms apply when you create a CallAnswerDesk account or use our service on behalf of a business. By using CallAnswerDesk you agree to them.',
   sections: [
     {
-      id: 'using-voxtalk',
-      title: 'Using Voxtalk',
+      id: 'using-callanswerdesk',
+      title: 'Using CallAnswerDesk',
       body: 'You must be at least 18 and authorised to act for the business you sign up. You are responsible for the phone numbers you connect and for telling callers that an AI agent may answer.',
     },
     {
@@ -1129,7 +1129,7 @@ export const TERMS_DOC = {
     {
       id: 'acceptable-use',
       title: 'Acceptable use',
-      body: 'Do not use Voxtalk for spam, robocalls, harassment, emergency services or anything unlawful. We may pause an agent that breaks these rules and will always tell you why.',
+      body: 'Do not use CallAnswerDesk for spam, robocalls, harassment, emergency services or anything unlawful. We may pause an agent that breaks these rules and will always tell you why.',
     },
     {
       id: 'your-content',
@@ -1139,7 +1139,7 @@ export const TERMS_DOC = {
     {
       id: 'liability',
       title: 'Liability',
-      body: 'We work hard to keep Voxtalk running, but the service is provided as is. Our total liability is limited to the fees you paid in the twelve months before a claim.',
+      body: 'We work hard to keep CallAnswerDesk running, but the service is provided as is. Our total liability is limited to the fees you paid in the twelve months before a claim.',
     },
     {
       id: 'changes',
@@ -1148,7 +1148,7 @@ export const TERMS_DOC = {
     },
   ],
   contactBody: 'Questions about these terms go straight to our legal team.',
-  contactEmail: 'legal@voxtalk.ai',
+  contactEmail: 'legal@callanswerdesk.ai',
 };
 
 export const COOKIES_DOC = {
@@ -1159,7 +1159,7 @@ export const COOKIES_DOC = {
   intro:
     'The small files this website stores in your browser, what each one does and how to turn them off.',
   sideLabel: 'Cookies',
-  lead: 'This policy covers voxtalk.ai and the Voxtalk dashboard. Our voice agents do not use cookies, because phone calls do not have browsers.',
+  lead: 'This policy covers callanswerdesk.ai and the CallAnswerDesk dashboard. Our voice agents do not use cookies, because phone calls do not have browsers.',
   sections: [
     {
       id: 'what-cookies-are',
@@ -1192,5 +1192,5 @@ export const COOKIES_DOC = {
     },
   ],
   contactBody: 'Ask us anything about cookies or tracking on this site.',
-  contactEmail: 'privacy@voxtalk.ai',
+  contactEmail: 'privacy@callanswerdesk.ai',
 };

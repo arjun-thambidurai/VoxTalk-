@@ -570,7 +570,7 @@ export function StepsSection({ onNavigate }) {
 
                 <img
                   src="/images/caller-imani.jpg"
-                  alt="Portrait of a team member in the Voxtalk call report"
+                  alt="Portrait of a team member in the CallAnswerDesk call report"
                   loading="lazy"
                   className="dt-report-avatar"
                 />

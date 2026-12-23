@@ -29,7 +29,7 @@ export function UseCasesPage({ onNavigate }) {
               </h1>
               <div className="dt-subpage-hero-row">
                 <p className="dt-subpage-intro">
-                  From dental front desks to HVAC dispatch, Voxtalk picks up every call, books the
+                  From dental front desks to HVAC dispatch, CallAnswerDesk picks up every call, books the
                   work and keeps your people on the jobs that need them.
                 </p>
                 <div className="dt-subpage-actions">
@@ -220,7 +220,7 @@ export function UseCasesPage({ onNavigate }) {
                   <div className="dt-sched-photo">
                     <img
                       src="/images/orbit-09.jpg"
-                      alt="Customer confirming an appointment booked by Voxtalk"
+                      alt="Customer confirming an appointment booked by CallAnswerDesk"
                       style={{ objectPosition: '50% 20%' }}
                     />
                   </div>
@@ -305,7 +305,7 @@ export function UseCasesPage({ onNavigate }) {
                   <div className="dt-outbound-photo">
                     <img
                       src="/images/orbit-06.jpg"
-                      alt="Lead answering a callback from Voxtalk"
+                      alt="Lead answering a callback from CallAnswerDesk"
                       loading="lazy"
                       style={{ objectPosition: '50% 25%' }}
                     />
